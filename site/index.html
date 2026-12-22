@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Nightshift: reply to applicants while they're still looking</title>
+  <meta name="description" content="Nightshift texts new job applicants within a minute, evenings and weekends included, asks your screening questions and books the interview. For hourly hiring. Free, open source, and you host it.">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self'; font-src 'self'; script-src 'none'; base-uri 'none'; form-action 'none'">
+  <meta name="theme-color" content="#150F2B">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="docs.css">
+</head>
+<body>
+  <header class="top">
+    <img src="logo.svg" alt="Nightshift" width="180" height="58">
+    <nav><a href="app/">Try the demo</a><a href="https://github.com/amancollective/nightshift#install-it">Install</a><a href="https://github.com/amancollective/nightshift">GitHub</a></nav>
+  </header>
+  <main>
+    <section class="hero">
+      <h1>Reply to applicants while they're still looking. <em>Even at midnight on a Friday.</em></h1>
+      <p>Hourly workers apply after their shift. You call back Monday, and by then the good ones have taken another job. Nightshift texts them back in a minute, asks your questions and books the interview.</p>
+      <p class="cta"><a class="btn primary" href="app/">Try the demo</a><a class="btn" href="https://github.com/amancollective/nightshift#install-it">Install it</a></p>
+      <img class="shot" src="example.png" alt="Nightshift's applicant page for Maya Rodriguez, Line Cook: texts sent at 11:42 PM on a Friday asking three questions, her answers, two interview times, and the booking for Tuesday at 10 AM, beside her answers and the Hired button.">
+    </section>
+    <section class="card">
+      <h2>What it does</h2>
+      <ul class="feats">
+        <li><b>Texts back in a minute</b>From your own Twilio number, as soon as someone applies on your apply page or a job board sends them over.</li>
+        <li><b>Asks your questions</b>Yes or no, pick one, or their own words. It reads "yeah", "2" and "Tue 10am", and passes anything else to you.</li>
+        <li><b>Books the interview</b>From each location's interview hours, then sends a reminder the evening before and on the day.</li>
+        <li><b>Leaves the decisions to you</b>Someone whose answers don't fit waits for a person. Questions about pay go to you. You can take over any conversation.</li>
+      </ul>
+    </section>
+    <section class="card">
+      <h2>How it works</h2>
+      <ol class="flow">
+        <li><b>Run Nightshift</b> on your own server, with Docker or on Render, and connect your Twilio number.</li>
+        <li><b>Add your locations and jobs.</b> Each job gets an apply page and three example questions to change.</li>
+        <li><b>Link the apply page from your job posts,</b> or have your job board send applicants to Nightshift.</li>
+      </ol>
+<pre>docker run -d -p 8080:8080 -v nightshift-data:/data \
+  -e NIGHTSHIFT_PASSWORD='choose-a-long-password' \
+  -e NIGHTSHIFT_PUBLIC_URL='https://hiring.yourcompany.com' \
+  nightshift</pre>
+    </section>
+    <section class="card">
+      <h2>Polite by design</h2>
+      <p>Nightshift only texts people who ticked the box, and STOP ends it for good. It says it's automated when asked. Reminders and nudges wait for the morning. And it never turns anyone down unless you choose that.</p>
+    </section>
+    <section class="card">
+      <h2>Want help?</h2>
+      <p>Nightshift is made by Aman Dudeja. To get it set up for your locations and job boards, get in touch at <a href="https://amandudeja.com">amandudeja.com</a>.</p>
+    </section>
+  </main>
+  <footer class="foot">Nightshift is open source under the GNU AGPL, version 3. The demo's company, people and texts are made up. Twilio is a trademark of its owner; Nightshift isn't made by Twilio or connected with it.</footer>
+</body>
+</html>

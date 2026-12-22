@@ -1,0 +1,37 @@
+name: Something's broken
+description: Nightshift isn't doing what it should.
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What did you do, what did you expect, and what did you see instead?
+    validations:
+      required: true
+  - type: dropdown
+    id: where
+    attributes:
+      label: Where?
+      options:
+        - Screening questions
+        - Reading replies
+        - Interview booking
+        - Reminders
+        - Quiet hours
+        - The apply page and webhook
+        - Twilio
+        - The dashboard
+        - Running the server
+    validations:
+      required: true
+  - type: textarea
+    id: example
+    attributes:
+      label: What happened
+      description: Paste the texts from the applicant's page (change the name and number), and say what you expected Nightshift to send. Never paste a Twilio token. Remove anything private first.
+  - type: input
+    id: setup
+    attributes:
+      label: Browser, device or system
+      placeholder: e.g. Docker on a VPS, Twilio toll-free number, 3 locations
